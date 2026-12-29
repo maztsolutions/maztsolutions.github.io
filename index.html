@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michael Zapata | Senior .NET Developer & AI Engineer en formación</title>
+<meta name="description" content="Michael Andrés Zapata Tapia, desarrollador .NET Senior con más de 10 años de experiencia en backend, integraciones y sistemas empresariales. Formación en AI Engineering.">
+<meta name="theme-color" content="#0b121b">
+<link rel="icon" type="image/png" href="profile.png">
+<meta property="og:title" content="Michael Zapata | Senior .NET Developer & AI Engineer en formación">
+<meta property="og:description" content="Ingeniería de software con experiencia real y una nueva etapa enfocada en IA aplicada.">
+<style>
+:root{color-scheme:dark;--bg:#0b121b;--paper:#101b28;--surface:#142231;--line:#293b4d;--ink:#eef5f7;--muted:#a8b8c6;--accent:#81e0c3;--accent2:#b5c7ff;--soft:#162f30;--radius:18px;--max:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:5px;border-radius:5px}
+.wrap{width:min(var(--max),calc(100% - 56px));margin-inline:auto}
+header{position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line);background:rgba(11,18,27,.96)}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:74px;gap:28px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:750;letter-spacing:-.025em;white-space:nowrap}
+.mark{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--accent);color:#092821;font-size:15px;font-weight:850;letter-spacing:-.07em}
+nav{display:flex;align-items:center;gap:25px;font-size:14px;color:var(--muted);font-weight:600}
+nav a:hover{color:var(--accent)}
+nav .nav-contact{border:1px solid var(--line);border-radius:8px;padding:8px 14px;color:var(--ink)}
+.menu{display:none;background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:7px 12px}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);padding:0}
+.hero::before{content:"";position:absolute;width:800px;height:440px;top:-180px;right:-280px;background:radial-gradient(ellipse,rgba(34,105,104,.22),transparent 68%);pointer-events:none}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.22fr .78fr;gap:54px;align-items:center;min-height:600px;padding:82px 0 73px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;text-transform:uppercase;font-size:12px;font-weight:750;letter-spacing:.13em;color:var(--accent)}
+.eyebrow::before{content:"";width:8px;height:8px;background:var(--accent);border-radius:50%;box-shadow:0 0 0 4px rgba(129,224,195,.12)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(43px,6vw,73px);line-height:1.04;letter-spacing:-.067em;margin:22px 0 16px}
+.role{font-size:clamp(23px,3.1vw,36px);font-weight:650;letter-spacing:-.035em;line-height:1.16;color:var(--accent)}
+.role span{display:block;color:var(--accent2);font-size:.72em;font-weight:550;margin-top:8px;letter-spacing:-.02em}
+.hero-copy{max-width:620px;color:var(--muted);font-size:18px;line-height:1.7;margin-top:25px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:31px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:47px;padding:10px 18px;border-radius:9px;font-size:14px;font-weight:750;cursor:pointer;border:1px solid transparent;transition:background .2s,border-color .2s,transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#08251f}
+.btn-primary:hover{background:#a4efd8}
+.btn-secondary{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.btn-secondary:hover{border-color:var(--accent)}
+.local{font-size:13px;color:var(--muted);margin-top:22px;display:flex;gap:17px;flex-wrap:wrap}
+.local a:hover{color:var(--accent)}
+.profile-card{background:linear-gradient(145deg,#142633,#101a26 70%);border:1px solid #314857;border-radius:var(--radius);padding:32px;box-shadow:0 20px 65px #050a10aa;position:relative}
+.profile-card::before{content:"";position:absolute;top:0;left:30px;right:30px;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:.7}
+.portrait-frame{width:min(270px,100%);aspect-ratio:1;margin:0 auto 25px;padding:5px;border-radius:50%;border:1px solid #81e0c3;background:linear-gradient(145deg,#193b3d,#152433);box-shadow:0 0 0 6px rgba(129,224,195,.045),0 14px 38px rgba(0,0,0,.3);overflow:hidden}
+.portrait-frame img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center}
+@media(max-width:830px){.portrait-frame{width:min(230px,100%)}}
+.card-kicker{color:var(--muted);font-size:12px;text-transform:uppercase;font-weight:700;letter-spacing:.12em}
+.metric{margin:15px 0 22px}
+.metric strong{display:block;font-size:59px;line-height:1;letter-spacing:-.065em;color:var(--accent)}
+.metric span{font-size:15px;color:var(--ink)}
+.rule{height:1px;background:var(--line);margin:23px 0}
+.lane{display:flex;gap:14px;align-items:flex-start;margin-top:19px}
+.lane-icon{flex:0 0 38px;height:38px;border:1px solid #35545a;background:#122d31;color:var(--accent);border-radius:9px;display:grid;place-items:center;font:700 13px ui-monospace,SFMono-Regular,Consolas,monospace}
+.lane:nth-of-type(4) .lane-icon{color:var(--accent2);border-color:#3b4260;background:#222b3d}
+.lane h3{font-size:15px;line-height:1.2;margin:2px 0 5px}
+.lane p{font-size:13px;line-height:1.55;color:var(--muted)}
+section{padding:78px 0;scroll-margin-top:10px}
+section+section{border-top:1px solid var(--line)}
+.section-head{margin-bottom:34px;display:flex;justify-content:space-between;gap:30px;align-items:end}
+.section-head h2,.about h2,.contact-info h2{font-size:clamp(30px,4.5vw,47px);letter-spacing:-.045em;line-height:1.13;margin:8px 0 0}
+.section-head p{max-width:440px;color:var(--muted);font-size:15px}
+.label{font-size:12px;color:var(--accent);font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:72px;align-items:start}
+.about h2{margin-bottom:23px}
+.about .body-copy p{color:var(--muted);font-size:17px;margin-bottom:16px}
+.about .body-copy strong{color:var(--ink)}
+.factbox{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.factbox dl{margin:0}
+.fact{padding:13px 0;border-bottom:1px solid var(--line)}
+.fact:first-child{padding-top:0}
+.fact:last-of-type{border-bottom:0}
+.fact dt{font-size:12px;font-weight:650;color:var(--muted)}
+.fact dd{margin:3px 0 0;font-size:15px;font-weight:650;overflow-wrap:anywhere}
+.factbox .btn{margin-top:17px;width:100%}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:25px;min-width:0}
+.tile h3{font-size:19px;line-height:1.28;letter-spacing:-.025em;margin-bottom:11px}
+.tile p{font-size:14px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:19px}
+.tag{font-size:12px;line-height:1.45;font-weight:600;padding:5px 9px;border:1px solid #324456;border-radius:6px;color:#cbd6e3;background:#162331;white-space:normal}
+.learning{background:#0f1925}
+.learning .tile{border-color:#365453;background:linear-gradient(150deg,#14282b,#121e2b 70%)}
+.status{display:inline-block;font-size:12px;font-weight:750;color:var(--accent);margin-bottom:14px}
+.learning .tag{background:#173032;border-color:#365453}
+.note{margin-top:20px;color:var(--muted);font-size:14px;padding:13px 16px;background:#101b28;border:1px solid var(--line);border-radius:10px}
+.case .case-type{display:block;color:var(--accent);font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.08em;margin-bottom:14px}
+.case .case-client{color:var(--accent2);font-size:13px;margin-bottom:12px}
+.timeline{position:relative}
+.entry{display:grid;grid-template-columns:195px minmax(0,1fr);gap:30px;padding:24px 0 24px 22px;position:relative;border-left:1px solid var(--line)}
+.entry::before{content:"";position:absolute;left:-5px;top:33px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.entry+.entry{border-top:1px solid #263747}
+.entry-meta{font-size:13px;color:var(--muted)}
+.entry-meta strong{display:block;font-size:15px;color:var(--ink);margin-bottom:3px}
+.entry h3{font-size:20px;line-height:1.3;letter-spacing:-.02em;margin-bottom:4px}
+.entry .employer{color:var(--accent);font-size:14px;font-weight:650;margin-bottom:9px}
+.entry p{color:var(--muted);font-size:15px}
+.entry ul{margin:8px 0 0;padding-left:18px;color:var(--muted);font-size:15px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.split h3{font-size:20px;margin-bottom:12px}
+.split p+p{margin-top:11px}
+.contact-panel{display:grid;grid-template-columns:1.15fr .85fr;gap:54px;align-items:center;border:1px solid #355356;border-radius:var(--radius);background:linear-gradient(120deg,#173038,#11202c 65%);padding:43px}
+.contact-info h2{margin-bottom:15px}
+.contact-info p{color:var(--muted);font-size:16px}
+.contact-links{display:grid;gap:12px}
+.contact-row{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:50px;border:1px solid #38505d;border-radius:9px;padding:11px 13px;background:#101e2a;min-width:0}
+.contact-row:hover{border-color:var(--accent)}
+.contact-row span{min-width:0;overflow-wrap:anywhere;font-size:14px}
+.contact-row span strong{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.arrow{color:var(--accent);font-size:17px;flex:0 0 auto}
+#copy-status{font-size:13px;color:var(--accent);min-height:20px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot a:hover{color:var(--accent)}
+@media(max-width:920px){.hero-inner{gap:30px;grid-template-columns:1fr .75fr;padding:66px 0;min-height:0}.profile-card{padding:24px}.about{gap:30px}.grid{grid-template-columns:repeat(2,1fr)}.grid>.tile:last-child:nth-child(odd){grid-column:1/-1}.contact-panel{gap:25px;padding:30px}nav{gap:15px}}
+@media(max-width:830px){html{scroll-padding-top:78px}.wrap{width:calc(100% - 36px)}.nav{min-height:64px;gap:10px}.menu{display:block}.js nav{display:none;position:absolute;top:64px;left:0;right:0;padding:17px 18px;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.js nav.open{display:flex}.js nav a{padding:9px 10px}.nav-contact{align-self:start}header:not(.js) .nav{flex-wrap:wrap}header:not(.js) nav{gap:10px;flex-wrap:wrap;padding-bottom:10px}.hero-inner,.about,.contact-panel,.split{grid-template-columns:1fr;gap:28px}.hero-inner{padding:54px 0 40px}.hero-copy{font-size:16px}.profile-card{padding:23px}h1{font-size:clamp(43px,12vw,62px);margin-top:17px}.section-head{display:block;margin-bottom:24px}.section-head p{margin-top:12px}.grid{grid-template-columns:1fr;gap:12px}.tile{padding:23px}.grid>.tile:last-child:nth-child(odd){grid-column:auto}section{padding:53px 0}.entry{grid-template-columns:1fr;gap:9px;padding:21px 0 21px 20px}.entry::before{top:29px}.entry-meta strong{display:inline;margin-right:8px}.contact-panel{padding:25px 20px}.contact-links{min-width:0}.local{gap:9px}.foot{gap:6px}.factbox{padding:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+/* Pure, reversible scroll fades. Layout, positions and section backgrounds remain unchanged. */
+.scroll-effects .scroll-fade{opacity:var(--section-opacity,1);transition:opacity 140ms linear}
+.scroll-effects .scroll-fade:focus-within{opacity:1;transition:none}
+@media(prefers-reduced-motion:reduce){.scroll-effects .scroll-fade{opacity:1;transition:none}}
+
+/* Refined engineering portfolio: quiet motion, technical evidence and active navigation. */
+header{background:rgba(11,18,27,.88);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);transition:background .2s,border-color .2s}
+header.is-scrolled{background:rgba(11,18,27,.97);border-bottom-color:#33495a}
+header::after{content:"";position:absolute;bottom:-1px;left:0;width:var(--reading-progress,0%);height:2px;background:var(--accent);opacity:.8;pointer-events:none}
+nav a{position:relative;transition:color .18s,border-color .18s}
+nav a[aria-current="location"]{color:var(--accent)}
+nav a[aria-current="location"]:not(.nav-contact)::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:2px;background:var(--accent);border-radius:2px}
+nav a.nav-contact[aria-current="location"]{border-color:var(--accent)}
+@keyframes intro-text{from{opacity:0;filter:blur(5px)}to{opacity:1;filter:blur(0)}}
+@keyframes intro-portrait{from{opacity:0;transform:scale(.965);filter:blur(4px)}to{opacity:1;transform:scale(1);filter:blur(0)}}
+.intro-active .hero h1{animation:intro-text .68s cubic-bezier(.2,.75,.25,1) both}
+.intro-active .hero .role{animation:intro-text .62s .14s ease-out both}
+.intro-active .hero .hero-copy,.intro-active .hero .actions,.intro-active .hero .local{animation:intro-text .55s .24s ease-out both}
+.intro-active .hero .portrait-frame{animation:intro-portrait .78s .12s cubic-bezier(.2,.75,.25,1) both}
+.reveal-word{display:inline-block;white-space:nowrap}
+.scroll-effects .reveal-char{opacity:var(--char-opacity,1);transition:opacity 100ms linear}
+.scroll-effects section:focus-within .reveal-char{opacity:1}
+.project-showcase{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.project-case{display:flex;flex-direction:column;min-width:0;padding:25px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);transition:border-color .2s,background .2s}
+.project-case:hover{border-color:#496b6c;background:#12202b}
+.project-case.featured{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:30px;padding:31px}
+.project-case.featured h3{font-size:clamp(25px,3.2vw,36px);line-height:1.15;letter-spacing:-.04em;margin-bottom:12px}
+.project-case h3{font-size:24px;line-height:1.22;letter-spacing:-.03em;margin-bottom:10px}
+.case-type{display:block;color:var(--accent);font-size:12px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.case-client{font-size:13px;color:var(--accent2);margin-bottom:13px;font-weight:600}
+.project-case p{color:var(--muted);font-size:15px;line-height:1.65}
+.project-case .case-client{color:var(--accent2);font-size:13px}
+.tech-panel{display:flex;flex-direction:column;justify-content:center;min-height:178px;padding:20px;background-color:#0d1924;background-image:linear-gradient(#25374655 1px,transparent 1px),linear-gradient(90deg,#25374655 1px,transparent 1px);background-size:26px 26px;border:1px solid #314856;border-radius:13px;gap:12px}
+.project-case:not(.featured) .tech-panel{margin-bottom:23px;min-height:158px}
+.tech-panel-title{font:650 11px/1.3 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.09em;color:#a8b8c6;text-transform:uppercase}
+.tech-flow{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap}
+.tech-node{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1 1 92px;min-width:0;padding:12px 7px;border:1px solid #3b5961;background:#11262c;color:#e8f6f4;border-radius:8px;text-align:center;font:650 13px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}
+.tech-node small{display:block;font:500 11px/1.3 system-ui,sans-serif;color:#9ab6bd;margin-top:4px}
+.tech-arrow{color:var(--accent);font-weight:750;font-size:18px;flex:0 0 auto}
+.tech-services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tech-service{padding:8px 10px;border:1px solid #3b4b61;border-radius:7px;background:#152334;color:#cbd4f6;font:600 12px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;text-align:center;overflow-wrap:anywhere}
+.tech-panel.featured-visual{min-height:224px}
+.project-note{margin-top:15px;color:var(--muted);font-size:13px}
+@media(max-width:920px){.project-case.featured{gap:20px;padding:25px}.tech-panel{padding:16px}}
+@media(max-width:830px){nav a[aria-current="location"]:not(.nav-contact)::after{left:10px;right:auto;width:20px;bottom:2px}.project-showcase{grid-template-columns:1fr;gap:14px}.project-case.featured{grid-column:auto;grid-template-columns:1fr;gap:24px}.project-case.featured .tech-panel{min-height:190px}.project-case{padding:22px}}
+@media(max-width:480px){.flow-linked{display:grid;grid-template-columns:1fr;gap:4px}.flow-linked .tech-arrow{text-align:center;transform:rotate(90deg)}}
+@media(max-width:360px){.tech-flow{gap:5px}.tech-node{font-size:11px;padding:9px 5px}.tech-arrow{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.intro-active .hero h1,.intro-active .hero .role,.intro-active .hero .hero-copy,.intro-active .hero .actions,.intro-active .hero .local,.intro-active .hero .portrait-frame{animation:none}.scroll-effects .reveal-char{opacity:1;transition:none}}
+
+
+/* Scroll-linked stacking: only the selected middle group. */
+.section-stack{position:relative;isolation:isolate;--stack-header-height:74px}
+.stack-anchor{display:block;position:relative;height:0;scroll-margin-top:10px}
+.stack-panel{position:relative;border-top:1px solid var(--line);background:var(--bg);isolation:isolate}
+.stack-panel.learning{background:#0f1925}
+.stack-panel[data-stack-index="0"]{z-index:1}
+.stack-panel[data-stack-index="1"]{z-index:2}
+.stack-panel[data-stack-index="2"]{z-index:3}
+.stack-panel[data-stack-index="3"]{z-index:4}
+#experiencia{border-top:1px solid var(--line)}
+.stack-enabled .stack-panel{
+  min-height:calc(100vh - var(--stack-header-height) - var(--stack-offset,0px) - 8px);
+  min-height:calc(100svh - var(--stack-header-height) - var(--stack-offset,0px) - 8px);
+  display:flex;flex-direction:column;justify-content:center;
+  box-shadow:0 -15px 35px rgba(0,0,0,.14);
+}
+.stack-enabled .stack-panel:not(.stack-last){position:sticky;top:var(--stack-sticky-top,74px)}
+@media(prefers-reduced-motion:reduce){.stack-enabled .stack-panel{position:relative!important;top:auto!important;min-height:0;display:block;box-shadow:none}}
+
+
+/* Engineering Evolution: central career rail, alternate milestones and real parallel branches. */
+.career-legend{display:flex;gap:22px;flex-wrap:wrap;align-items:center;margin:-7px 0 30px;padding:13px 16px;border:1px solid var(--line);border-radius:9px;background:#101b28;font-size:13px;color:var(--muted)}
+.career-legend span{display:inline-flex;align-items:center;gap:8px}
+.career-dot{width:8px;height:8px;border-radius:50%;background:var(--legend-color,#81e0c3);display:inline-block;flex:0 0 8px}
+.career-timeline{position:relative;--rail-x:50%;--rail-half:32px;padding:5px 0 2px}
+.career-rail{position:absolute;top:34px;height:var(--rail-height,calc(100% - 68px));left:var(--rail-x);width:2px;transform:translateX(-1px);background:#2b4249;border-radius:2px;pointer-events:none}
+.career-rail::after{content:"";position:absolute;inset:0 0 auto;height:100%;background:linear-gradient(180deg,#a7ebd6,#81e0c3);border-radius:2px}
+.scroll-effects .career-rail::after{height:var(--rail-progress,100%)}
+.career-row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);align-items:start;gap:0;margin-bottom:21px}
+.career-row:last-child{margin-bottom:0}
+.career-node{position:absolute;top:29px;left:var(--rail-x);width:12px;height:12px;transform:translate(-50%,-50%);border:2px solid #0b121b;border-radius:50%;background:var(--accent);box-shadow:0 0 0 1px #81e0c36b;z-index:1;pointer-events:none}
+.career-row:nth-child(2) .career-node{width:15px;height:15px;box-shadow:0 0 0 3px #81e0c32a,0 0 18px #81e0c345}
+.career-card{--branch:#81e0c3;position:relative;min-width:0;border:1px solid #314353;background:linear-gradient(155deg,#142231,#101b28 75%);border-radius:14px;padding:20px 22px;transition:border-color .18s,background .18s}
+.career-card:hover{border-color:var(--branch);background:#142333}
+.career-card.side-left{grid-column:1;grid-row:1}
+.career-card.side-right{grid-column:3;grid-row:1}
+.career-card::before{content:"";position:absolute;top:28px;height:2px;width:32px;background:var(--branch);pointer-events:none;opacity:.9}
+.career-card.side-left::before{right:-33px;transform-origin:right center}
+.career-card.side-right::before{left:-33px;transform-origin:left center}
+.scroll-effects .career-card::before{transform:scaleX(var(--branch-progress,1))}
+.scroll-effects .career-node{opacity:var(--branch-progress,1)}
+.career-card.parallel{--branch:#b5a4ed;border-color:#484461;background:linear-gradient(145deg,#20283b,#151f2e 82%)}
+.career-card.learning-branch{--branch:#9aafea;border-color:#4a607f;background:linear-gradient(145deg,#1e2f43,#131e2d 82%)}
+.career-card.current{border-color:#4f817c;background:linear-gradient(145deg,#163033,#13232d 82%)}
+.career-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.career-date{font-size:13px;color:#aebdc9;font-weight:650}
+.branch-chip{display:inline-flex;align-items:center;max-width:100%;padding:3px 7px;border:1px solid #526473;border:1px solid color-mix(in srgb,var(--branch) 45%,transparent);border-radius:5px;color:var(--branch);font:600 10px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}
+.career-card h3{font-size:clamp(19px,2vw,23px);letter-spacing:-.025em;line-height:1.25;margin:0 0 5px}
+.career-employer{color:var(--branch);font-size:14px;font-weight:650;line-height:1.45;margin:0 0 11px}
+.career-description{color:var(--muted);font-size:14px;line-height:1.65;margin:0}
+.career-location{display:block;font-size:12px;color:#8d9fac;margin-top:13px}
+.career-link{display:inline-flex;gap:7px;align-items:center;margin-top:13px;color:var(--branch);font-size:13px;font-weight:650}
+.career-link:hover{text-decoration:underline}
+@media(max-width:830px){
+  .career-legend{gap:12px;margin-bottom:23px;padding:11px 13px}
+  .career-timeline{--rail-x:16px;--rail-half:16px;padding:3px 0}
+  .career-rail{top:32px}
+  .career-row{grid-template-columns:32px minmax(0,1fr);gap:11px 0;margin-bottom:13px}
+  .career-row .career-card{grid-column:2;grid-row:auto;padding:17px 16px}
+  .career-card.side-left::before,.career-card.side-right::before{left:-17px;right:auto;width:16px;transform-origin:left center}
+  .career-card::after{content:"";position:absolute;width:9px;height:9px;left:-21px;top:24.5px;border-radius:50%;background:var(--branch);box-shadow:0 0 0 2px #0b121b}
+  .career-node{display:none}
+  .scroll-effects .career-card::after{opacity:var(--branch-progress,1)}
+  .career-card h3{font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){.scroll-effects .career-rail::after{height:100%}.scroll-effects .career-card::before{transform:none}.scroll-effects .career-node,.scroll-effects .career-card::after{opacity:1}}
+
+</style>
+</head>
+<body id="inicio">
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Michael Zapata, inicio"><span class="mark" aria-hidden="true">MZ</span>Michael Zapata</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav-links">Menú</button>
+    <nav id="nav-links" aria-label="Navegación principal">
+      <a href="#perfil">Sobre mí</a><a href="#stack">Tecnologías</a><a href="#ia">AI Engineering</a><a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#contacto" class="nav-contact">Contacto</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="eyebrow">Ingeniería de software · IA aplicada</div>
+        <h1 id="hero-title">Hola, soy<br>Michael Zapata.</h1>
+        <p class="role">Senior .NET Developer<span>AI Engineer en formación</span></p>
+        <p class="hero-copy">Más de 10 años construyendo soluciones backend, APIs e integraciones en entornos empresariales. Hoy amplío mi experiencia en ingeniería de software hacia el diseño de sistemas de inteligencia artificial confiables, mantenibles y aplicados a problemas reales.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#ia">Mi camino hacia la IA <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-secondary" href="CV_Michael_Zapata.pdf" download>Descargar CV <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-secondary" href="CV_Michael_Zapata_Imprimir.pdf" download>CV para imprimir <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="local"><span>Lanús Oeste · Buenos Aires, Argentina</span><a href="https://www.linkedin.com/in/michael-andres-zapata-tapia-51b8043a1" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/maztsolutions" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+      </div>
+      <aside class="profile-card" aria-label="Resumen de perfil">
+        <div class="portrait-frame"><img src="profile.png" alt="Retrato profesional en blanco y negro de Michael Zapata" width="270" height="270" decoding="async"></div>
+        <p class="card-kicker">Trayectoria profesional</p>
+        <div class="metric"><strong>10+</strong><span>años de experiencia en software</span></div>
+        <div class="rule"></div>
+        <div class="lane"><span class="lane-icon" aria-hidden="true">.NET</span><div><h3>Backend & arquitectura</h3><p>C#, APIs REST, microservicios, datos e integraciones.</p></div></div>
+        <div class="lane"><span class="lane-icon" aria-hidden="true">CI</span><div><h3>Liderazgo & calidad</h3><p>Software Factory, DevOps, pruebas y entrega continua.</p></div></div>
+        <div class="lane"><span class="lane-icon" aria-hidden="true">AI</span><div><h3>AI Engineering en formación</h3><p>LLMs, RAG y sistemas agentic con fundamentos de ingeniería.</p></div></div>
+      </aside>
+    </div>
+  </section>
+  <div class="section-stack">
+    <div class="stack-anchor" id="perfil" aria-hidden="true"></div>
+    <section class="stack-panel" data-stack-index="0">
+    <div class="wrap about">
+      <div class="body-copy">
+        <p class="label">Perfil profesional</p>
+        <h2>El software es mi base.<br>La IA, mi próximo desafío.</h2>
+        <p>Soy <strong>Michael Andrés Zapata Tapia</strong>, desarrollador .NET Senior con trayectoria en banca, fintech, seguros y plataformas de gestión. Mi trabajo se centra en crear soluciones backend, integrar servicios y mantener sistemas que deben funcionar de forma confiable en producción.</p>
+        <p>También fui <strong>Software Factory Leader</strong>, liderando equipos de desarrollo e incorporando prácticas de DevOps, integración continua y calidad de software.</p>
+        <p>Actualmente me estoy formando en <strong>AI Engineering</strong> con la intención de combinar esa experiencia con modelos de lenguaje, recuperación de información y automatización inteligente. Mi objetivo es construir soluciones de IA con el mismo rigor que aplico al software tradicional.</p>
+      </div>
+      <aside class="factbox">
+        <dl>
+          <div class="fact"><dt>Experiencia principal</dt><dd>Desarrollo .NET Senior</dd></div>
+          <div class="fact"><dt>Formación en curso</dt><dd>AI Engineering</dd></div>
+          <div class="fact"><dt>Sector</dt><dd>Banca, fintech, seguros y sistemas empresariales</dd></div>
+          <div class="fact"><dt>Ubicación</dt><dd>Buenos Aires, Argentina</dd></div>
+          <div class="fact"><dt>Contacto</dt><dd><a href="mailto:mazt1981@outlook.com">mazt1981@outlook.com</a></dd></div>
+        </dl>
+        <a class="btn btn-secondary" href="#contacto">Conectemos <span aria-hidden="true">→</span></a>
+      </aside>
+    </div>
+  </section>
+    <div class="stack-anchor" id="stack" aria-hidden="true"></div>
+    <section class="stack-panel" data-stack-index="1">
+    <div class="wrap">
+      <div class="section-head"><div><p class="label">Experiencia técnica</p><h2>Tecnologías y prácticas</h2></div><p>Herramientas y enfoques utilizados a lo largo de mi trayectoria profesional.</p></div>
+      <div class="grid">
+        <article class="tile"><h3>Backend & APIs</h3><p>Desarrollo y evolución de aplicaciones, servicios REST, microservicios e integraciones.</p><div class="tags"><span class="tag">C#</span><span class="tag">.NET / .NET Core</span><span class="tag">ASP.NET Web API</span><span class="tag">SignalR</span></div></article>
+        <article class="tile"><h3>Datos & seguridad</h3><p>Persistencia relacional, acceso a datos, autenticación y autorización de aplicaciones.</p><div class="tags"><span class="tag">SQL Server</span><span class="tag">Entity Framework</span><span class="tag">Dapper</span><span class="tag">PostgreSQL</span><span class="tag">OAuth 2.0</span><span class="tag">IdentityServer4</span></div></article>
+        <article class="tile"><h3>Calidad & DevOps</h3><p>Automatización de entrega, prácticas de testing, logging y despliegues.</p><div class="tags"><span class="tag">TDD / BDD</span><span class="tag">Git</span><span class="tag">GitLab CI</span><span class="tag">Jenkins</span><span class="tag">IIS</span><span class="tag">Serilog / NLog</span><span class="tag">Blue-green deployments</span></div></article>
+        <article class="tile"><h3>Full stack & otros ecosistemas</h3><p>Experiencia previa con distintos lenguajes y plataformas de desarrollo.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Vue.js</span><span class="tag">Python / Django</span><span class="tag">Java EE</span><span class="tag">Perl</span><span class="tag">Node.js</span></div></article>
+        <article class="tile"><h3>Arquitectura & modernización</h3><p>Refactorización, mantenimiento evolutivo, integración con sistemas externos y mejora de aplicaciones existentes.</p><div class="tags"><span class="tag">Sistemas empresariales</span><span class="tag">Integraciones</span><span class="tag">Refactorización</span></div></article>
+        <article class="tile"><h3>Liderazgo técnico</h3><p>Coordinación de equipos, planificación de implementación y adopción de prácticas de ingeniería.</p><div class="tags"><span class="tag">Software Factory</span><span class="tag">DevOps</span><span class="tag">Análisis funcional</span></div></article>
+      </div>
+    </div>
+  </section>
+    <div class="stack-anchor" id="ia" aria-hidden="true"></div>
+    <section class="learning stack-panel" data-stack-index="2">
+    <div class="wrap">
+      <div class="section-head"><div><p class="label">Formación en curso</p><h2>Mi camino hacia AI Engineering</h2></div><p>Mi enfoque de aprendizaje combina IA generativa con la experiencia de construir software empresarial.</p></div>
+      <div class="grid">
+        <article class="tile"><span class="status">Área de formación</span><h3>IA generativa en aplicaciones .NET</h3><p>Explorar cómo integrar modelos de lenguaje en aplicaciones C#, definir contratos de salida y utilizar herramientas con límites claros.</p><div class="tags"><span class="tag">LLMs</span><span class="tag">Microsoft.Extensions.AI</span><span class="tag">Structured Outputs</span><span class="tag">Tool Calling</span></div></article>
+        <article class="tile"><span class="status">Área de formación</span><h3>RAG & recuperación de información</h3><p>Estudiar embeddings, segmentación documental, búsqueda semántica y respuestas basadas en evidencia, con mecanismos de evaluación.</p><div class="tags"><span class="tag">RAG</span><span class="tag">Embeddings</span><span class="tag">Vector Search</span><span class="tag">Evaluation</span></div></article>
+        <article class="tile"><span class="status">Área de formación</span><h3>Sistemas agentic & AI Software Factory</h3><p>Explorar sistemas de agentes para apoyar el ciclo de desarrollo, análisis de código y automatización con controles y supervisión humana.</p><div class="tags"><span class="tag">AI Agents</span><span class="tag">Agentic Workflows</span><span class="tag">Human-in-the-loop</span><span class="tag">AI Safety</span></div></article>
+      </div>
+      <p class="note"><strong>Estado:</strong> estas áreas forman parte de mi formación actual. Incorporaré proyectos y demostraciones a medida que estén desarrollados y validados.</p>
+    </div>
+  </section>
+    <div class="stack-anchor" id="proyectos" aria-hidden="true"></div>
+    <section class="stack-panel stack-last" data-stack-index="3">
+    <div class="wrap">
+      <div class="section-head"><div><p class="label">Experiencia aplicada</p><h2>Proyectos y contribuciones</h2></div><p>Iniciativas profesionales en las que participé: integración de sistemas, desarrollo de servicios y mejora de procesos de ingeniería.</p></div>
+      <div class="project-showcase">
+        <article class="project-case featured">
+          <div class="case-detail">
+            <span class="case-type">Banca · Identidad digital</span>
+            <h3>Identidad digital y fe de vida</h3>
+            <p class="case-client">Banco Piano · GYF Inteligencia Digital</p>
+            <p>Desarrollo del backend de una aplicación móvil de fe de vida para jubilados, con integración biométrica mediante Sobio, autenticación segura y despliegue en IIS.</p>
+            <div class="tags"><span class="tag">.NET Core 5</span><span class="tag">SQL Server</span><span class="tag">OAuth 2.0</span><span class="tag">TDD</span></div>
+          </div>
+          <div class="tech-panel featured-visual" aria-label="Componentes técnicos mencionados en la experiencia: aplicación móvil, API .NET, SQL Server, IdentityServer4 y Sobio">
+            <span class="tech-panel-title">Componentes de integración</span>
+            <div class="tech-flow flow-linked">
+              <div class="tech-node">App móvil</div><span class="tech-arrow" aria-hidden="true">↔</span><div class="tech-node">API .NET</div><span class="tech-arrow" aria-hidden="true">↔</span><div class="tech-node">SQL Server</div>
+            </div>
+            <div class="tech-services"><span class="tech-service">IdentityServer4 · OAuth 2.0</span><span class="tech-service">Sobio · Biometría</span></div>
+          </div>
+        </article>
+        <article class="project-case">
+          <div class="tech-panel" aria-label="Ualá: microservicios .NET Core; MODO y Banco Municipal: desarrollo e integración">
+            <span class="tech-panel-title">Servicios e integraciones</span>
+            <div class="tech-flow">
+              <div class="tech-node">Ualá<small>Microservicios</small></div><div class="tech-node">MODO / BMR<small>Integración bancaria</small></div>
+            </div>
+            <div class="tech-services"><span class="tech-service">.NET Core</span><span class="tech-service">SQL Server</span></div>
+          </div>
+          <span class="case-type">Fintech &amp; banca</span>
+          <h3>Servicios de backend e integraciones</h3>
+          <p class="case-client">Ualá · MODO / Banco Municipal de Rosario</p>
+          <p>Desarrollo de microservicios para Ualá y participación en el desarrollo e implementación de un sistema junto con Banco Municipal de Rosario.</p>
+          <div class="tags"><span class="tag">.NET Core</span><span class="tag">Microservicios</span><span class="tag">SQL Server</span><span class="tag">IdentityServer4</span></div>
+        </article>
+        <article class="project-case">
+          <div class="tech-panel" aria-label="Prácticas de ingeniería: control de versiones, integración continua, pruebas y despliegue en IIS">
+            <span class="tech-panel-title">Flujo de entrega</span>
+            <div class="tech-flow flow-linked">
+              <div class="tech-node">Git<small>Cambios</small></div><span class="tech-arrow" aria-hidden="true">→</span><div class="tech-node">CI<small>Pruebas</small></div><span class="tech-arrow" aria-hidden="true">→</span><div class="tech-node">IIS<small>Deploy</small></div>
+            </div>
+            <div class="tech-services"><span class="tech-service">GitLab CI / Jenkins</span><span class="tech-service">Blue-green</span></div>
+          </div>
+          <span class="case-type">Software Factory</span>
+          <h3>Calidad y entrega continua</h3>
+          <p class="case-client">Edificar Seguros</p>
+          <p>Responsabilidad sobre equipos de desarrollo de empresas del grupo e implementación de prácticas DevOps, integración continua y despliegues blue-green.</p>
+          <div class="tags"><span class="tag">GitLab CI</span><span class="tag">Jenkins</span><span class="tag">TDD / BDD</span><span class="tag">IIS</span></div>
+        </article>
+      </div>
+      <p class="project-note">Los esquemas ilustran tecnologías y prácticas mencionadas en mi trayectoria; no representan diagramas de arquitectura interna de los clientes.</p>
+    </div>
+  </section>
+  </div>
+  <section id="experiencia">
+    <div class="wrap">
+      <div class="section-head"><div><p class="label">Trayectoria</p><h2>Experiencia profesional</h2></div><p>Más de una década de evolución técnica, experiencia en equipos y sistemas empresariales.</p></div>
+      <div class="career-legend" aria-label="Referencias de la línea de trayectoria">
+        <span><i class="career-dot" style="--legend-color:#81e0c3" aria-hidden="true"></i> Trayectoria profesional</span>
+        <span><i class="career-dot" style="--legend-color:#b5a4ed" aria-hidden="true"></i> Períodos simultáneos</span>
+        <span><i class="career-dot" style="--legend-color:#9aafea" aria-hidden="true"></i> Formación en IA</span>
+      </div>
+      <div class="career-timeline" aria-label="Línea de tiempo profesional, de la experiencia más reciente a la más antigua">
+        <div class="career-rail" aria-hidden="true"></div>
+        <div class="career-row">
+          <span class="career-node" aria-hidden="true"></span>
+          <article class="career-card side-left current">
+            <div class="career-meta"><span class="career-date">Sep. 2022 – actualidad</span><span class="branch-chip">main · HEAD</span></div>
+            <h3>WinSystem</h3><p class="career-employer">Desarrollador .NET</p>
+            <p class="career-description">Desarrollo full stack de aplicaciones con .NET.</p><span class="career-location">Empresa en España</span>
+          </article>
+          <article class="career-card side-right learning-branch">
+            <div class="career-meta"><span class="career-date">Formación actual</span><span class="branch-chip">learning/ai-engineering</span></div>
+            <h3>AI Engineering</h3><p class="career-employer">En formación</p>
+            <p class="career-description">Integración de LLMs con .NET, RAG, evaluación y sistemas agénticos con supervisión humana. Una rama de aprendizaje, no una experiencia laboral.</p>
+            <a class="career-link" href="#ia">Ver focos de formación <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <div class="career-row">
+          <span class="career-node" aria-hidden="true"></span>
+          <article class="career-card side-right">
+            <div class="career-meta"><span class="career-date">Feb. 2021 – Sep. 2022</span></div>
+            <h3>GYF Inteligencia Digital</h3><p class="career-employer">Analista Programador C# / .NET Core Senior</p>
+            <p class="career-description">Proyectos de desarrollo backend para Ualá, Banco Piano y MODO / Banco Municipal de Rosario.</p><span class="career-location">Buenos Aires, Argentina</span>
+          </article>
+          <article class="career-card side-left parallel">
+            <div class="career-meta"><span class="career-date">Ene. 2019 – Sep. 2022</span><span class="branch-chip">Período simultáneo</span></div>
+            <h3>Somos Arado</h3><p class="career-employer">Programador C# / .NET Core Senior</p>
+            <p class="career-description">Desarrollo full stack de una plataforma de recopilación y análisis de noticias para informes, con .NET Core, Vue.js, SQL Server, Python y Django.</p><span class="career-location">Buenos Aires, Argentina</span>
+          </article>
+        </div>
+        <div class="career-row">
+          <span class="career-node" aria-hidden="true"></span>
+          <article class="career-card side-left">
+            <div class="career-meta"><span class="career-date">Dic. 2016 – Feb. 2021</span></div>
+            <h3>Edificar Seguros S.A.</h3><p class="career-employer">Software Factory Leader</p>
+            <p class="career-description">Liderazgo de equipos de desarrollo de las empresas del grupo e implementación de prácticas DevOps, CI, TDD, BDD y despliegues blue-green en IIS.</p><span class="career-location">Buenos Aires, Argentina</span>
+          </article>
+        </div>
+        <div class="career-row">
+          <span class="career-node" aria-hidden="true"></span>
+          <article class="career-card side-right">
+            <div class="career-meta"><span class="career-date">Oct. 2015 – Dic. 2016</span></div>
+            <h3>Interacción Seguros S.A.</h3><p class="career-employer">Analista Funcional</p>
+            <p class="career-description">Planificación, diseño y dirección de la implementación de un nuevo sistema de gestión, además de soporte a usuarios.</p><span class="career-location">Buenos Aires, Argentina</span>
+          </article>
+        </div>
+        <div class="career-row">
+          <span class="career-node" aria-hidden="true"></span>
+          <article class="career-card side-left">
+            <div class="career-meta"><span class="career-date">Jun. 2014 – Oct. 2015</span></div>
+            <h3>Interacción Seguros S.A.</h3><p class="career-employer">Analista de Aplicaciones</p>
+            <p class="career-description">Desarrollo y optimización del sistema de gestión, integración entre Perl y Java, consultas en PostgreSQL y rediseño de reportes con JasperReports.</p><span class="career-location">Buenos Aires, Argentina</span>
+          </article>
+          <article class="career-card side-right parallel">
+            <div class="career-meta"><span class="career-date">Feb. 2015 – Mar. 2015</span><span class="branch-chip">Período simultáneo</span></div>
+            <h3>Costa Verde · Restaurante Turístico</h3><p class="career-employer">Programador de Sistemas</p>
+            <p class="career-description">Aplicación web adaptable a tablets para gestión de mesas, pedidos, cobros y comunicación en tiempo real con cocina. Node.js, Express, Socket.IO y MySQL.</p>
+          </article>
+        </div>
+        <div class="career-row">
+          <span class="career-node" aria-hidden="true"></span>
+          <article class="career-card side-right">
+            <div class="career-meta"><span class="career-date">Oct. 2013 – Ene. 2014</span></div>
+            <h3>Compuboot</h3><p class="career-employer">Programador Java Web Freelance</p>
+            <p class="career-description">Desarrollo de una aplicación de recepción de equipos y partes (RMA), con acceso por roles, gestión de clientes y comprobantes, usando Java EE, JPA y MySQL.</p><span class="career-location">Buenos Aires, Argentina</span>
+          </article>
+        </div>
+        <div class="career-row">
+          <span class="career-node" aria-hidden="true"></span>
+          <article class="career-card side-left">
+            <div class="career-meta"><span class="career-date">Ene. 2008 – Dic. 2012</span></div>
+            <h3>Servicio técnico independiente</h3><p class="career-employer">Técnico de PC y redes</p>
+            <p class="career-description">Armado y reparación de equipos, diagnóstico de hardware y software, cableado de redes, copias de seguridad y configuración de impresoras.</p>
+          </article>
+        </div>
+      </div>
+      <div class="split">
+        <article class="tile"><h3>Formación académica</h3><p><strong>Instituto Raúl Scalabrini Ortiz</strong><br>Estudios de Analista de Sistemas · 2013–2017</p><p><strong>Escuela de Comercio N.º 6 San Martín</strong><br>Perito Mercantil, Administración de Empresas</p></article>
+        <article class="tile"><h3>Formación complementaria</h3><p>Fundamentos de Python, bases de datos y SQL, HTML, CSS y Java Web.</p><p>Cursor, subagentes de IA e IA sostenible para desarrolladores.</p></article>
+      </div>
+    </div>
+  </section>
+  <section id="contacto">
+    <div class="wrap contact-panel">
+      <div class="contact-info">
+        <p class="label">Contacto</p>
+        <h2>Conectemos.</h2>
+        <p>Me interesan oportunidades donde pueda aportar mi experiencia en .NET y continuar desarrollándome en AI Engineering, en equipos que construyan soluciones de software e IA de manera responsable.</p>
+        <div class="actions"><a class="btn btn-primary" href="mailto:mazt1981@outlook.com">Enviarme un mensaje <span aria-hidden="true">↗</span></a><button type="button" class="btn btn-secondary" id="copy-email">Copiar correo</button></div>
+        <p id="copy-status" role="status" aria-live="polite"></p>
+      </div>
+      <div class="contact-links">
+        <a class="contact-row" href="mailto:mazt1981@outlook.com"><span><strong>Email</strong>mazt1981@outlook.com</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="contact-row" href="https://www.linkedin.com/in/michael-andres-zapata-tapia-51b8043a1" target="_blank" rel="noopener noreferrer"><span><strong>LinkedIn</strong>Michael Andrés Zapata Tapia</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="contact-row" href="https://github.com/maztsolutions" target="_blank" rel="noopener noreferrer"><span><strong>GitHub</strong>maztsolutions</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="contact-row" href="CV_Michael_Zapata.pdf" download><span><strong>Curriculum vitae</strong>Descargar CV en PDF</span><span class="arrow" aria-hidden="true">↓</span></a>
+        <a class="contact-row" href="CV_Michael_Zapata_Imprimir.pdf" download><span><strong>CV para imprimir</strong>PDF en blanco y negro</span><span class="arrow" aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Michael Andrés Zapata Tapia</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+<script>
+(()=> {
+  const header=document.querySelector('header'), menu=document.querySelector('.menu'), nav=document.querySelector('#nav-links');
+  header.classList.add('js');
+  function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}
+  menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){closeMenu();menu.focus()}});
+  // Scroll-linked progressive opacity on headings and complete sections.
+  const fadeSections=Array.from(document.querySelectorAll('main section:not(.hero) > .wrap'));
+  const careerTimeline=document.querySelector('.career-timeline');
+  const careerRows=Array.from(document.querySelectorAll('.career-row'));
+  const navSections=Array.from(nav.querySelectorAll('a[href^="#"]')).map(link=>({link,section:document.querySelector(link.getAttribute('href'))})).filter(item=>item.section);
+  const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const root=document.documentElement;
+  const clamp=n=>Math.max(0,Math.min(1,n));
+  const ease=n=>n*n*(3-2*n);
+  let fadeFrame=0;
+  let activeSection='';
+  fadeSections.forEach(section=>section.classList.add('scroll-fade'));
+  const headlineEffects=Array.from(document.querySelectorAll('main section:not(.hero) h2')).map(heading=>{
+    const label=heading.innerText.replace(/\s+/g,' ').trim();
+    heading.setAttribute('aria-label',label);
+    heading.classList.add('word-reveal');
+    const textNodes=[];
+    const walker=document.createTreeWalker(heading,NodeFilter.SHOW_TEXT);
+    while(walker.nextNode())textNodes.push(walker.currentNode);
+    const chars=[];
+    textNodes.forEach(node=>{
+      const part=document.createDocumentFragment();
+      (node.textContent.match(/\S+|\s+/g)||[]).forEach(token=>{
+        if(/^\s+$/.test(token)){part.append(document.createTextNode(token));return}
+        const word=document.createElement('span');word.className='reveal-word';word.setAttribute('aria-hidden','true');
+        Array.from(token).forEach(char=>{
+          const span=document.createElement('span');span.className='reveal-char';span.textContent=char;chars.push(span);word.append(span);
+        });
+        part.append(word);
+      });
+      node.replaceWith(part);
+    });
+    return {heading,chars,last:-1};
+  });
+  const fadeProgress=(top,height,viewport)=>{
+    const distance=Math.min(viewport*.29,Math.max(100,height*.45));
+    return ease(clamp((viewport-12-top)/distance));
+  };
+  function updateScrollFades(){
+    fadeFrame=0;
+    const viewport=window.innerHeight;
+    const scrollY=window.scrollY;
+    const distance=Math.max(1,root.scrollHeight-viewport);
+    const atBottom=scrollY>=distance-3;
+    const navPositions=navSections.map(item=>item.section.getBoundingClientRect().top);
+    const sectionRects=fadeSections.map(section=>section.getBoundingClientRect());
+    const headingRects=headlineEffects.map(item=>item.heading.getBoundingClientRect());
+    const careerRect=careerTimeline.getBoundingClientRect();
+    const careerRowRects=careerRows.map(row=>row.getBoundingClientRect());
+    let current='';
+    navSections.forEach((item,index)=>{if(navPositions[index]<=Math.min(210,viewport*.27))current=item.section.id});
+    if(atBottom&&navSections.length)current=navSections.at(-1).section.id;
+    if(current!==activeSection){
+      activeSection=current;
+      navSections.forEach(({link,section})=>{
+        if(section.id===current)link.setAttribute('aria-current','location');
+        else link.removeAttribute('aria-current');
+      });
+    }
+    header.classList.toggle('is-scrolled',scrollY>30);
+    header.style.setProperty('--reading-progress',(clamp(scrollY/distance)*100).toFixed(1)+'%');
+    if(reducedMotion.matches){root.classList.remove('scroll-effects');return}
+    fadeSections.forEach((section,index)=>{
+      const rect=sectionRects[index];
+      const amount=atBottom&&rect.top<viewport?1:fadeProgress(rect.top,rect.height,viewport);
+      section.style.setProperty('--section-opacity',amount.toFixed(3));
+    });
+    headlineEffects.forEach((item,index)=>{
+      const rect=headingRects[index];
+      const {chars}=item;
+      const revealDistance=Math.min(viewport*.33,Math.max(110,rect.height*2.2));
+      const progress=atBottom&&rect.top<viewport?1:clamp((viewport-18-rect.top)/revealDistance);
+      const step=Math.round(progress*1000);
+      if(step===item.last)return;
+      item.last=step;
+      const portion=progress*(chars.length+2);
+      chars.forEach((char,i)=>char.style.setProperty('--char-opacity',(0.28+0.72*ease(clamp((portion-i)/3))).toFixed(3)));
+    });
+    const railStart=window.innerWidth<=830?32:34;
+    const railLength=Math.max(1,careerRowRects[careerRowRects.length-1].top-careerRowRects[0].top);
+    careerTimeline.style.setProperty('--rail-height',railLength+'px');
+    const railAmount=atBottom?1:clamp((viewport*.74-careerRect.top-railStart)/railLength);
+    careerTimeline.style.setProperty('--rail-progress',(railAmount*100).toFixed(2)+'%');
+    careerRows.forEach((row,index)=>{
+      const amount=atBottom?1:ease(clamp((viewport-40-careerRowRects[index].top)/Math.min(180,viewport*.23)));
+      row.style.setProperty('--branch-progress',amount.toFixed(3));
+    });
+    root.classList.add('scroll-effects');
+  }
+  function queueScrollFades(){
+    if(!fadeFrame)fadeFrame=window.requestAnimationFrame(updateScrollFades);
+  }
+  window.addEventListener('scroll',queueScrollFades,{passive:true});
+  window.addEventListener('resize',queueScrollFades,{passive:true});
+  window.addEventListener('pageshow',queueScrollFades);
+  if(reducedMotion.addEventListener)reducedMotion.addEventListener('change',queueScrollFades);
+  else if(reducedMotion.addListener)reducedMotion.addListener(queueScrollFades);
+  // Pin the selected panels at a safe viewport boundary, then let each next panel cover the previous one.
+  const stackContainer=document.querySelector('.section-stack');
+  const stackPanels=Array.from(stackContainer.querySelectorAll('.stack-panel'));
+  let stackFrame=0;
+  function stackStickyTop(headerHeight,offset,panelHeight,viewportHeight){
+    // Tall panels scroll through all their content before their bottom edge is pinned.
+    return Math.min(headerHeight+offset,viewportHeight-panelHeight-4);
+  }
+  function updateStackLayout(){
+    stackFrame=0;
+    if(reducedMotion.matches){
+      root.classList.remove('stack-enabled');
+      return;
+    }
+    const headerHeight=Math.ceil(header.getBoundingClientRect().height);
+    const viewportHeight=window.innerHeight;
+    const step=window.innerWidth<=830?8:14;
+    stackContainer.style.setProperty('--stack-header-height',headerHeight+'px');
+    stackPanels.forEach((panel,index)=>panel.style.setProperty('--stack-offset',index*step+'px'));
+    root.classList.add('stack-enabled');
+    const heights=stackPanels.map(panel=>panel.offsetHeight);
+    stackPanels.forEach((panel,index)=>panel.style.setProperty('--stack-sticky-top',stackStickyTop(headerHeight,index*step,heights[index],viewportHeight)+'px'));
+    queueScrollFades();
+  }
+  function queueStackLayout(){
+    if(!stackFrame)stackFrame=window.requestAnimationFrame(updateStackLayout);
+  }
+  window.addEventListener('resize',queueStackLayout,{passive:true});
+  window.addEventListener('pageshow',queueStackLayout);
+  if(reducedMotion.addEventListener)reducedMotion.addEventListener('change',queueStackLayout);
+  else if(reducedMotion.addListener)reducedMotion.addListener(queueStackLayout);
+  if('ResizeObserver' in window){
+    const stackObserver=new ResizeObserver(queueStackLayout);
+    stackPanels.forEach(panel=>stackObserver.observe(panel));
+    stackObserver.observe(header);
+  }
+  // When navigating with the keyboard, uncover a focused control if a later panel overlays it.
+  stackContainer.addEventListener('focusin',event=>{
+    if(!root.classList.contains('stack-enabled'))return;
+    const target=event.target;
+    if(!target.matches(':focus-visible'))return;
+    const panel=target.closest('.stack-panel');
+    if(!panel)return;
+    const rect=target.getBoundingClientRect();
+    if(rect.top<0||rect.bottom>window.innerHeight)return;
+    const x=rect.left+rect.width/2,y=rect.top+rect.height/2;
+    const covering=document.elementFromPoint(x,y);
+    if(covering&&!panel.contains(covering)){
+      const anchor=panel.previousElementSibling;
+      if(anchor?.classList.contains('stack-anchor'))anchor.scrollIntoView({block:'start',behavior:'instant'});
+    }
+  });
+  if(!reducedMotion.matches&&window.scrollY<30&&(!window.location.hash||window.location.hash==='#inicio')){
+    root.classList.add('intro-active');
+    window.setTimeout(()=>root.classList.remove('intro-active'),1150);
+  }
+  updateStackLayout();
+  updateScrollFades();
+  const button=document.querySelector('#copy-email'), status=document.querySelector('#copy-status'), email='mazt1981@outlook.com';
+  button.addEventListener('click',async()=>{
+    try{if(!navigator.clipboard)throw Error('Clipboard unavailable');await navigator.clipboard.writeText(email);status.textContent='Correo copiado.'}
+    catch(e){const input=document.createElement('textarea');input.value=email;input.setAttribute('readonly','');input.style.position='fixed';input.style.opacity='0';document.body.append(input);input.select();try{if(!document.execCommand('copy'))throw Error('Copy failed');status.textContent='Correo copiado.'}catch(e){status.textContent='Correo: '+email}finally{input.remove();button.focus()}}
+  });
+})();
+</script>
+</body>
+</html>
+
